@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guitartab-ai"
+version = "0.1.0"
+description = "Open-source audio/MIDI to guitar tablature tool with multilingual UI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "GuitarTab AI contributors" }]
+keywords = ["guitar", "tablature", "music-transcription", "midi", "basic-pitch", "open-source"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pretty_midi>=0.2.10",
+]
+
+[project.optional-dependencies]
+transcribe = [
+    "basic-pitch>=0.4.0",
+    "librosa>=0.10.0",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+[project.scripts]
+guitartab-ai = "guitartab_ai.cli:main"
+guitartab-ai-gui = "guitartab_ai.gui:launch_gui"
+
+[project.urls]
+Homepage = "https://github.com/bux74192-lang/guitartab-ai"
+Issues = "https://github.com/bux74192-lang/guitartab-ai/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+guitartab_ai = ["locales/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

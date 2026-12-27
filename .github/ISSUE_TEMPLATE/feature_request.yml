@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a new feature, export format, tuning, language, or algorithm improvement.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Please explain the use case and why it matters.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: For example, MIDI import, Guitar Pro export, better chord fingering, or a new language.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe the feature or workflow you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Existing tools, workarounds, or related projects.
+  - type: checkboxes
+    id: legal
+    attributes:
+      label: Legal and ethical check
+      options:
+        - label: I understand this project must not bypass paywalls, fan-group gates, DRM, or access controls.
+          required: true

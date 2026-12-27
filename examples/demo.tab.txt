@@ -1,0 +1,11 @@
+# GuitarTab AI v0.1.0
+# Source: built-in demo
+# Tuning: Standard EADGBE
+# Generated at: 2026-12-27T14:59:27+08:00
+# Columns are time-ordered note onsets, not quantized measures. Verify tricky chords and fingerings by ear.
+E4|-0-|-1-|-3-|-0-|---|---|-0-|
+B3|---|---|---|---|-3-|-1-|-1-|
+G3|---|---|---|---|---|---|-0-|
+D3|---|---|---|---|---|---|---|
+A2|---|---|---|---|---|---|-3-|
+E2|---|---|---|---|---|---|---|

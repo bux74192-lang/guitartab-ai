@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a problem with transcription, tab generation, CLI, GUI, or translations.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as possible. Do not upload copyrighted audio or paid tabs.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the expected behavior and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `guitartab-ai ...`
+        2. Use this tuning/options...
+        3. See the error...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python version, package version/commit, and whether the issue also happens with `--demo`.
+      placeholder: |
+        - OS: Windows 11
+        - Python: 3.12
+        - Version/commit: 0.1.0
+        - Demo works: yes/no
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message or traceback
+      render: shell
+  - type: textarea
+    id: input-details
+    attributes:
+      label: Input details
+      description: File type, duration, tuning, and whether it is solo guitar, chords, drums, vocals, etc. Do not attach private recordings unless authorized.
